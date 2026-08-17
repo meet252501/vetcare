@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline | VetCare</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f8fafc;
+      color: #0f172a;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    p { font-size: 1rem; color: #475569; max-width: 400px; line-height: 1.5; }
+    button {
+      margin-top: 1.5rem;
+      background-color: #14b8a6;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background-color: #0d9488; }
+  </style>
+</head>
+<body>
+  <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1-1.565 1.293 8.744 8.744 0 0 0-9.124-5.352"/>
+    <path d="M19.13 14.126a10.74 10.74 0 0 1-4.043 6.787 1 1 0 0 1-1.258-1.583 8.74 8.74 0 0 0 3.29-5.526"/>
+    <path d="M4.87 9.874a10.74 10.74 0 0 1 4.043-6.787 1 1 0 0 1 1.258 1.583 8.74 8.74 0 0 0-3.29 5.526"/>
+    <path d="M13.267 18.924a10.744 10.744 0 0 1-11.205-6.575 1 1 0 0 1 1.565-1.293 8.744 8.744 0 0 0 9.124 5.352"/>
+    <line x1="2" y1="2" x2="22" y2="22"/>
+  </svg>
+  <h1>You're offline</h1>
+  <p>Please check your internet connection and try again. VetCare requires an active connection to consult with our veterinarians.</p>
+  <button onclick="window.location.reload()">Retry Connection</button>
+</body>
+</html>

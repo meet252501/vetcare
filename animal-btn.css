@@ -1,0 +1,104 @@
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 0 21px;
+      overflow: visible;
+      border: 0;
+      border-radius: 16px 16px 20px 20px;
+      color: var(--white);
+      background: var(--ink);
+      box-shadow: 0 10px 22px rgba(16,47,43,.18);
+      font-size: .92rem;
+      font-weight: 700;
+      cursor: pointer;
+      isolation: isolate;
+      transition: .32s var(--ease);
+    }
+
+    .animal-btn::before,
+    .animal-btn::after {
+      position: absolute;
+      top: -5px;
+      width: 15px;
+      height: 14px;
+      border-radius: 85% 20% 40% 45%;
+      background: inherit;
+      content: "";
+      z-index: -1;
+      transition: .32s var(--ease);
+    }
+
+    .animal-btn::before {
+      left: 13px;
+      transform: rotate(-25deg);
+    }
+
+    .animal-btn::after {
+      right: 13px;
+      transform: rotate(25deg) scaleX(-1);
+    }
+
+    .animal-btn:hover {
+      box-shadow: 0 16px 32px rgba(16,47,43,.24);
+      transform: translateY(-4px);
+    }
+
+    .animal-btn:hover::before {
+      transform: rotate(-38deg);
+    }
+
+    .animal-btn:hover::after {
+      transform: rotate(38deg) scaleX(-1);
+    }
+
+    .animal-btn.coral {
+      color: var(--ink);
+      background: var(--coral);
+      box-shadow: 0 12px 28px rgba(255,128,109,.3);
+    }
+
+    .animal-btn.mint {
+      color: var(--ink);
+      background: var(--mint);
+    }
+
+    .animal-btn.light {
+      color: var(--ink);
+      background: var(--white);
+    }
+
+    .animal-btn.outline {
+      color: var(--ink);
+      border: 1.5px solid var(--ink);
+      background: transparent;
+      box-shadow: none;
+    }
+
+    .animal-btn.outline::before,
+    .animal-btn.outline::after {
+      border: 1.5px solid var(--ink);
+      border-bottom: 0;
+      background: var(--cream);
+    }
+
+    .paw-mini {
+      position: relative;
+      width: 15px;
+      height: 13px;
+      border-radius: 55% 55% 48% 48%;
+      background: currentColor;
+      transform: scale(.6);
+    }
+
+    .paw-mini::before {
+      position: absolute;
+      top: -10px;
+      left: -8px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      box-shadow: 9px -4px 0 currentColor, 18px 0 0 currentColor;
+      content: "";
+    }

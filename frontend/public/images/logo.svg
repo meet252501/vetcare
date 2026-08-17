@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 800" width="1120" height="800" role="img" aria-label="VetCare logo system">
+  <title>VetCare – Logo System</title>
+  <desc>Premium digital veterinary healthcare identity. A geometric paw print whose central pad is a rounded medical cross. Deep teal on light surfaces; white on dark panels.</desc>
+
+  <defs>
+    <style>
+      .lbl {
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 2.6px;
+      }
+      .cap {
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 3.2px;
+      }
+    </style>
+
+    <!-- Symbol: 4 circular toes + rounded medical-cross pad -->
+    <g id="mark">
+      <circle cx="40" cy="27" r="8.5"/>
+      <circle cx="60" cy="27" r="8.5"/>
+      <circle cx="22" cy="45" r="8.5"/>
+      <circle cx="78" cy="45" r="8.5"/>
+      <rect x="43" y="42" width="14" height="42" rx="7"/>
+      <rect x="29" y="56" width="42" height="14" rx="7"/>
+    </g>
+
+    <!-- Custom geometric wordmark, derived from the mark's circles and stems -->
+    <g id="wordmark">
+      <!-- V -->
+      <path d="M0 0h8.6L17 36.2 25.4 0H34L21.4 48h-8.8L0 0z"/>
+      <!-- e -->
+      <path d="M56.2 13.8c9.6 0 16.4 6.8 16.4 16.6c0 .9-.1 1.7-.2 2.5H46.4c.9 5.4 5 9.1 10.4 9.1c3.7 0 6.8-1.6 8.6-4.3l5.8 3.5c-3.1 4.8-8.4 7.6-14.6 7.6c-10.2 0-17.8-7.6-17.8-18.2S46.2 13.8 56.2 13.8zm-9.6 14.2h19.4c-.8-4.6-4.6-7.6-9.7-7.6c-5.1 0-8.9 3-9.7 7.6z"/>
+      <!-- t  (echoes the medical cross) -->
+      <rect x="80.2" y="3.2" width="7.2" height="44.8" rx="3.6"/>
+      <rect x="73.2" y="14.2" width="21.2" height="6.4" rx="3.2"/>
+      <!-- C -->
+      <path d="M119.6 2c-12.2 0-21.4 9.4-21.4 22s9.2 22 21.4 22c7.6 0 14-3.8 17.4-10.2l-6.8-3.6c-2.1 3.8-5.8 6-10.6 6c-7.4 0-13-5.8-13-14.2s5.6-14.2 13-14.2c4.8 0 8.5 2.2 10.6 6l6.8-3.6C133.6 5.8 127.2 2 119.6 2z"/>
+      <!-- a  (single-story bowl echoes the toe circles) -->
+      <path fill-rule="evenodd" d="M165.2 13.8c-9.4 0-16.6 7.4-16.6 17.1S155.8 48 165.2 48c5.6 0 10.4-2.6 13.4-6.6v5.2h7.2V22.6c0-5.4-5.2-8.8-12.2-8.8h-8.4zm0 6.4c4.6 0 8.4 1.6 8.4 5.4v.6c-2.2-1.4-5-2.2-8.2-2.2c-6.2 0-10.8 3.8-10.8 9.7c0 1.4.3 2.7.8 3.8c-2.2-2.2-3.4-5.2-3.4-8.7c0-5.4 4-8.6 13.2-8.6zm1.2 20.6c-4.6 0-8-3-8-7.1s3.4-7.1 8-7.1c3.2 0 5.8.9 7.2 2.3v9.6c-1.4 1.4-4 2.3-7.2 2.3z"/>
+      <!-- r -->
+      <path d="M193.4 15h7.2v33h-7.2V15zm7.2 0c.4-1.8 3.4-3.4 8.4-3.4c1.2 0 2.3.1 3.3.3c.2 1.9.2 4.1.2 5.6c-1-.3-2.2-.5-3.5-.5c-3.6 0-5.6 1.4-6.2 3.6h-2.2V15z"/>
+      <path d="M200.6 13.8h1.2c6.6 0 11.4 3.2 11.4 10.2c0 6.8-4.6 10.6-11.6 10.6h-1V13.8zm7.2 10.2c0-3.8-2.2-5.4-5.8-5.4h-1.4v11h1.2c3.8 0 6-1.8 6-5.6z"/>
+      <!-- e -->
+      <path d="M237.4 13.8c9.6 0 16.4 6.8 16.4 16.6c0 .9-.1 1.7-.2 2.5h-25.8c.9 5.4 5 9.1 10.4 9.1c3.7 0 6.8-1.6 8.6-4.3l5.8 3.5c-3.1 4.8-8.4 7.6-14.6 7.6c-10.2 0-17.8-7.6-17.8-18.2S227.4 13.8 237.4 13.8zm-9.6 14.2h19.4c-.8-4.6-4.6-7.6-9.7-7.6c-5.1 0-8.9 3-9.7 7.6z"/>
+    </g>
+
+    <g id="lockup">
+      <use href="#mark"/>
+      <use href="#wordmark" transform="translate(108 18) scale(0.92)"/>
+    </g>
+  </defs>
+
+  <!-- Surfaces -->
+  <rect width="1120" height="400" fill="#F4FAF9"/>
+  <rect y="400" width="1120" height="400" fill="#0A2A27"/>
+
+  <!-- ========== LIGHT SURFACES ========== -->
+  <text class="cap" x="56" y="36" fill="#0F766E" opacity="0.45">LIGHT SURFACES</text>
+
+  <!-- App icon -->
+  <g transform="translate(56 64)">
+    <rect width="156" height="156" rx="36" fill="#0F766E"/>
+    <use href="#mark" fill="#FFFFFF" transform="translate(18 14) scale(1.2)"/>
+  </g>
+  <text class="lbl" x="56" y="242" fill="#0F766E" opacity="0.45">APP ICON</text>
+
+  <!-- Symbol -->
+  <use href="#mark" fill="#0F766E" transform="translate(256 70) scale(1.36)"/>
+  <text class="lbl" x="256" y="242" fill="#0F766E" opacity="0.45">SYMBOL</text>
+
+  <!-- Lockup -->
+  <g transform="translate(460 92)" fill="#0F766E">
+    <use href="#mark" transform="scale(0.88)"/>
+    <use href="#wordmark" transform="translate(98 16) scale(0.9)"/>
+  </g>
+  <text class="lbl" x="460" y="242" fill="#0F766E" opacity="0.45">LOCKUP</text>
+
+  <!-- Scale proof -->
+  <text class="lbl" x="56" y="286" fill="#0F766E" opacity="0.45">SCALE</text>
+  <g fill="#0F766E">
+    <use href="#mark" transform="translate(56 300) scale(0.64)"/>
+    <use href="#mark" transform="translate(140 308) scale(0.48)"/>
+    <use href="#mark" transform="translate(206 316) scale(0.32)"/>
+    <use href="#mark" transform="translate(254 322) scale(0.2)"/>
+    <use href="#mark" transform="translate(290 326) scale(0.16)"/>
+  </g>
+  <text class="lbl" x="56" y="380" fill="#0F766E" opacity="0.38">64</text>
+  <text class="lbl" x="140" y="380" fill="#0F766E" opacity="0.38">48</text>
+  <text class="lbl" x="206" y="380" fill="#0F766E" opacity="0.38">32</text>
+  <text class="lbl" x="254" y="380" fill="#0F766E" opacity="0.38">20</text>
+  <text class="lbl" x="290" y="380" fill="#0F766E" opacity="0.38">16</text>
+
+  <!-- Wordmark-only -->
+  <use href="#wordmark" fill="#0F766E" transform="translate(460 318) scale(0.78)"/>
+  <text class="lbl" x="460" y="380" fill="#0F766E" opacity="0.45">WORDMARK</text>
+
+  <!-- ========== DARK PANELS ========== -->
+  <text class="cap" x="56" y="436" fill="#5EEAD4" opacity="0.5">DARK PANELS</text>
+
+  <!-- App icon (brand tile holds on dark) -->
+  <g transform="translate(56 464)">
+    <rect width="156" height="156" rx="36" fill="#0F766E"/>
+    <use href="#mark" fill="#FFFFFF" transform="translate(18 14) scale(1.2)"/>
+  </g>
+  <text class="lbl" x="56" y="642" fill="#5EEAD4" opacity="0.45">APP ICON</text>
+
+  <!-- White symbol -->
+  <use href="#mark" fill="#FFFFFF" transform="translate(256 470) scale(1.36)"/>
+  <text class="lbl" x="256" y="642" fill="#5EEAD4" opacity="0.45">SYMBOL</text>
+
+  <!-- White lockup -->
+  <g transform="translate(460 492)" fill="#FFFFFF">
+    <use href="#mark" transform="scale(0.88)"/>
+    <use href="#wordmark" transform="translate(98 16) scale(0.9)"/>
+  </g>
+  <text class="lbl" x="460" y="642" fill="#5EEAD4" opacity="0.45">LOCKUP</text>
+
+  <!-- White scale proof -->
+  <text class="lbl" x="56" y="686" fill="#5EEAD4" opacity="0.45">SCALE</text>
+  <g fill="#FFFFFF">
+    <use href="#mark" transform="translate(56 700) scale(0.64)"/>
+    <use href="#mark" transform="translate(140 708) scale(0.48)"/>
+    <use href="#mark" transform="translate(206 716) scale(0.32)"/>
+    <use href="#mark" transform="translate(254 722) scale(0.2)"/>
+    <use href="#mark" transform="translate(290 726) scale(0.16)"/>
+  </g>
+  <text class="lbl" x="56" y="780" fill="#5EEAD4" opacity="0.38">64</text>
+  <text class="lbl" x="140" y="780" fill="#5EEAD4" opacity="0.38">48</text>
+  <text class="lbl" x="206" y="780" fill="#5EEAD4" opacity="0.38">32</text>
+  <text class="lbl" x="254" y="780" fill="#5EEAD4" opacity="0.38">20</text>
+  <text class="lbl" x="290" y="780" fill="#5EEAD4" opacity="0.38">16</text>
+
+  <!-- White wordmark-only -->
+  <use href="#wordmark" fill="#FFFFFF" transform="translate(460 718) scale(0.78)"/>
+  <text class="lbl" x="460" y="780" fill="#5EEAD4" opacity="0.45">WORDMARK</text>
+</svg>
